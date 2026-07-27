@@ -72,7 +72,7 @@ $("#quote-form").addEventListener("submit", event => {
   const form = new FormData(event.currentTarget);
   const items = form.get("message") || "Please send me your product catalogue.";
   const message = [
-    "Hello Trinity Plasticwear! I would like a quote.",
+    "Hello Sistaz Plasticwear! I would like a quote.",
     `Name: ${form.get("name")}`,
     `Phone: ${form.get("phone")}`,
     `Order type: ${form.get("type")}`,
