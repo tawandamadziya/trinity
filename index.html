@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trinity Plasticwear — durable, affordable household plasticware made for Zimbabwean homes, shops and institutions. Based in Hauna, Honde Valley.">
+  <meta name="theme-color" content="#123c2f">
+  <title>Trinity Plasticwear | Made for everyday Zimbabwe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><span>Zimbabwe-wide bulk delivery</span><span>•</span><span>Retail & wholesale</span><span>•</span><span>Prices in USD</span></div>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home" aria-label="Trinity Plasticwear home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>TRINITY<small>PLASTICWEAR</small></span>
+    </a>
+    <button class="menu-button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="#products">Products</a>
+      <a href="#delivery">Bulk & delivery</a>
+      <a href="#about">Our story</a>
+      <a href="#location">Find us</a>
+    </nav>
+    <a class="button button-small header-cta" href="#quote">Get a quote <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Colourful Trinity plasticware in Zimbabwe's Honde Valley"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light"><span></span> Proudly from Hauna, Zimbabwe</p>
+        <h1>Strong by design.<br><em>Made for life.</em></h1>
+        <p class="hero-copy">Reliable household plasticware shaped for the way Zimbabwe lives — honest prices, lasting quality, and colour for every home.</p>
+        <div class="hero-actions">
+          <a class="button button-coral" href="#products">Shop the range <span>↘</span></a>
+          <a class="text-link light" href="#quote">Request bulk pricing <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div><strong>12+</strong><span>everyday essentials</span></div>
+          <div><strong>10%</strong><span>bulk savings*</span></div>
+          <div><strong>100%</strong><span>Zimbabwean spirit</span></div>
+        </div>
+      </div>
+      <a href="#products" class="scroll-cue" aria-label="Scroll to products"><span>SCROLL</span><i>↓</i></a>
+    </section>
+
+    <section class="marquee" aria-label="Our values">
+      <div>
+        <span>BUILT TO LAST</span><b>✦</b><span>MADE IN HAUNA</span><b>✦</b><span>FAIR EVERYDAY PRICES</span><b>✦</b>
+        <span>BUILT TO LAST</span><b>✦</b><span>MADE IN HAUNA</span><b>✦</b><span>FAIR EVERYDAY PRICES</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow"><span></span> Everyday essentials</p>
+          <h2>Colour for every<br><em>corner of home.</em></h2>
+        </div>
+        <p>From washing day to market day, our range is designed to work hard, stack neatly and stay bright.</p>
+      </div>
+      <div class="product-toolbar reveal">
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter active" data-filter="all">All products</button>
+          <button class="filter" data-filter="home">Home</button>
+          <button class="filter" data-filter="storage">Storage</button>
+          <button class="filter" data-filter="outdoor">Outdoor</button>
+          <button class="filter" data-filter="commercial">Commercial</button>
+        </div>
+        <label class="search"><span>⌕</span><input id="product-search" type="search" placeholder="Search products…" aria-label="Search products"></label>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card reveal" data-category="home" data-name="20 litre secure bucket">
+          <div class="product-image crop-1"><span class="badge">Best seller</span></div>
+          <div class="product-info"><div><p>Home care</p><h3>20L Secure Bucket</h3></div><strong>$6.50</strong></div>
+          <button class="add-quote" data-product="20L Secure Bucket" data-price="6.5"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="home" data-name="large family wash basin">
+          <div class="product-image crop-2"></div>
+          <div class="product-info"><div><p>Home care</p><h3>Family Wash Basin</h3></div><strong>$4.00</strong></div>
+          <button class="add-quote" data-product="Family Wash Basin" data-price="4"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="home storage" data-name="woven laundry basket">
+          <div class="product-image crop-3"><span class="badge new">New colour</span></div>
+          <div class="product-info"><div><p>Laundry</p><h3>Woven Laundry Basket</h3></div><strong>$9.50</strong></div>
+          <button class="add-quote" data-product="Woven Laundry Basket" data-price="9.5"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="storage" data-name="freshkeep food container set">
+          <div class="product-image crop-4"></div>
+          <div class="product-info"><div><p>Kitchen</p><h3>FreshKeep 4-Piece Set</h3></div><strong>$12.00</strong></div>
+          <button class="add-quote" data-product="FreshKeep 4-Piece Set" data-price="12"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="outdoor storage" data-name="heavy duty refuse pedal bin">
+          <div class="product-image crop-5"></div>
+          <div class="product-info"><div><p>Utility</p><h3>Heavy-Duty Pedal Bin</h3></div><strong>$18.00</strong></div>
+          <button class="add-quote" data-product="Heavy-Duty Pedal Bin" data-price="18"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="outdoor" data-name="classic outdoor chair pair">
+          <div class="product-image crop-6"><span class="badge">Pair</span></div>
+          <div class="product-info"><div><p>Outdoor</p><h3>Classic Chair Pair</h3></div><strong>$24.00</strong></div>
+          <button class="add-quote" data-product="Classic Chair Pair" data-price="24"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="home storage" data-name="freshpour 2 litre water jug">
+          <div class="product-image new-catalogue crop-7"><span class="badge new">New</span></div>
+          <div class="product-info"><div><p>Kitchen</p><h3>FreshPour 2L Jug</h3></div><strong>$5.50</strong></div>
+          <button class="add-quote" data-product="FreshPour 2L Jug" data-price="5.5"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="home" data-name="family reusable dinnerware set plates bowls cups">
+          <div class="product-image new-catalogue crop-8"><span class="badge">24 pieces</span></div>
+          <div class="product-info"><div><p>Kitchen</p><h3>Family Dinnerware Set</h3></div><strong>$19.00</strong></div>
+          <button class="add-quote" data-product="Family Dinnerware Set" data-price="19"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="storage commercial" data-name="heavy duty stackable market crate">
+          <div class="product-image new-catalogue crop-9"></div>
+          <div class="product-info"><div><p>Commercial</p><h3>Stackable Market Crate</h3></div><strong>$11.50</strong></div>
+          <button class="add-quote" data-product="Stackable Market Crate" data-price="11.5"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="storage outdoor commercial" data-name="100 litre water storage drum">
+          <div class="product-image new-catalogue crop-10"><span class="badge">100 litres</span></div>
+          <div class="product-info"><div><p>Water storage</p><h3>100L Secure Water Drum</h3></div><strong>$32.00</strong></div>
+          <button class="add-quote" data-product="100L Secure Water Drum" data-price="32"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="outdoor home" data-name="garden watering can">
+          <div class="product-image new-catalogue crop-11"></div>
+          <div class="product-info"><div><p>Garden</p><h3>10L Garden Watering Can</h3></div><strong>$8.00</strong></div>
+          <button class="add-quote" data-product="10L Garden Watering Can" data-price="8"><span>Add to quote</span><i>+</i></button>
+        </article>
+        <article class="product-card reveal" data-category="home storage" data-name="compact insulated lunch box">
+          <div class="product-image new-catalogue crop-12"><span class="badge new">New</span></div>
+          <div class="product-info"><div><p>Food storage</p><h3>CarryFresh Lunch Box</h3></div><strong>$7.50</strong></div>
+          <button class="add-quote" data-product="CarryFresh Lunch Box" data-price="7.5"><span>Add to quote</span><i>+</i></button>
+        </article>
+      </div>
+      <p class="price-note">*Prices are estimated retail prices in USD and may change with colour, size, stock and order quantity.</p>
+    </section>
+
+    <section class="delivery-section" id="delivery">
+      <div class="delivery-image reveal"><img src="assets/bulk-delivery.png" alt="Trinity Plasticwear team loading a bulk delivery truck" loading="lazy"><span>HAUNA → ZIMBABWE</span></div>
+      <div class="delivery-copy reveal">
+        <p class="eyebrow light"><span></span> Wholesale made simple</p>
+        <h2>Big order?<br><em>We’ll bring it.</em></h2>
+        <p>Stocking a shop, lodge, school or event? We prepare mixed-product orders and coordinate dependable delivery from Hauna.</p>
+        <div class="delivery-benefits">
+          <div><i>01</i><span><strong>10% off 50+ units</strong><small>Mix colours and products in one order.</small></span></div>
+          <div><i>02</i><span><strong>Delivery arranged</strong><small>Mutare, Nyanga, Rusape, Harare & beyond.</small></span></div>
+          <div><i>03</i><span><strong>Friendly order support</strong><small>Get a clear quote before you commit.</small></span></div>
+        </div>
+        <a href="#quote" class="button button-cream">Build a bulk quote <span>↘</span></a>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-copy reveal">
+        <p class="eyebrow"><span></span> Rooted in the valley</p>
+        <h2>Useful things,<br><em>made beautifully.</em></h2>
+        <p>Trinity Plasticwear began with a simple belief: everyday essentials deserve thoughtful design. From Hauna in Zimbabwe’s green Honde Valley, we create practical products for real homes, busy shops and growing communities.</p>
+        <div class="pillars">
+          <div><b>01</b><strong>Durable</strong><span>Built for everyday knocks, drops and chores.</span></div>
+          <div><b>02</b><strong>Practical</strong><span>Easy to carry, clean, stack and store.</span></div>
+          <div><b>03</b><strong>Responsible</strong><span>Designed to last longer and waste less.</span></div>
+        </div>
+      </div>
+      <div class="about-art reveal" aria-label="Abstract shapes inspired by colourful plasticware">
+        <div class="sun"></div><div class="ring ring-one"></div><div class="ring ring-two"></div><div class="leaf">T</div>
+        <p><strong>HAUNA</strong><span>18.4992° S<br>32.8493° E</span></p>
+      </div>
+    </section>
+
+    <section class="location-section" id="location">
+      <div class="location-card reveal">
+        <p class="eyebrow"><span></span> Come say hello</p>
+        <h2>Find us in<br><em>Hauna.</em></h2>
+        <p>Hauna Growth Point<br>Honde Valley, Mutasa District<br>Manicaland, Zimbabwe</p>
+        <div class="hours"><span>MON — FRI</span><strong>08:00 — 17:00</strong><span>SATURDAY</span><strong>08:00 — 13:00</strong></div>
+        <a class="text-link" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=-18.499237&mlon=32.849269#map=16/-18.499237/32.849269">Open directions <span>↗</span></a>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe title="Map showing Hauna Growth Point, Zimbabwe" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=32.829%2C-18.519%2C32.869%2C-18.479&amp;layer=mapnik&amp;marker=-18.499237%2C32.849269"></iframe>
+        <div class="map-label"><span class="brand-mark mini"><i></i><i></i><i></i></span><b>TRINITY<br>PLASTICWEAR</b></div>
+      </div>
+    </section>
+
+    <section class="quote-section" id="quote">
+      <div class="quote-intro reveal">
+        <p class="eyebrow light"><span></span> Let’s talk</p>
+        <h2>Your order.<br><em>Your way.</em></h2>
+        <p>Add products from the catalogue or tell us what you need. We’ll confirm stock, final pricing and delivery cost.</p>
+        <div class="quote-total"><span>Current estimate</span><strong id="quote-total">$0.00</strong><small id="quote-count">No items added yet</small></div>
+      </div>
+      <form class="quote-form reveal" id="quote-form">
+        <div class="field-row"><label>YOUR NAME<input name="name" required placeholder="e.g. Tapiwa Moyo"></label><label>PHONE / WHATSAPP<input name="phone" required placeholder="+263 …"></label></div>
+        <div class="field-row"><label>ORDER TYPE<select name="type"><option>Bulk / wholesale</option><option>Retail</option><option>Institution / school</option><option>Event supply</option></select></label><label>DELIVERY AREA<input name="area" placeholder="Town or district"></label></div>
+        <label>SEND TO WHATSAPP LINE
+          <select name="whatsapp" required>
+            <option value="27614058424">South Africa · +27 61 405 8424</option>
+            <option value="263718447742">Zimbabwe · +263 71 844 7742</option>
+            <option value="263779292662">Zimbabwe · +263 77 929 2662</option>
+            <option value="27614801614">South Africa · +27 61 480 1614</option>
+          </select>
+        </label>
+        <label>PRODUCTS & QUANTITIES<textarea id="quote-message" name="message" rows="4" placeholder="Your selected products will appear here…"></textarea></label>
+        <label class="check"><input type="checkbox" name="delivery"><span>Include an estimated delivery fee</span></label>
+        <button class="button button-coral submit-button" type="submit">Send quote via WhatsApp <span>↗</span></button>
+        <p class="form-note">Your message will open securely in WhatsApp on the selected sales line.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark"><i></i><i></i><i></i></span><span>TRINITY<small>PLASTICWEAR</small></span></a>
+      <p>Made for the work,<br>colour and rhythm of home.</p>
+      <div class="footer-links"><div><span>Explore</span><a href="#products">Products</a><a href="#delivery">Bulk orders</a><a href="#about">Our story</a></div><div><span>WhatsApp</span><a target="_blank" rel="noopener" href="https://wa.me/27614058424">+27 61 405 8424</a><a target="_blank" rel="noopener" href="https://wa.me/263718447742">+263 71 844 7742</a><a target="_blank" rel="noopener" href="https://wa.me/263779292662">+263 77 929 2662</a><a target="_blank" rel="noopener" href="https://wa.me/27614801614">+27 61 480 1614</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© <i id="year"></i> Trinity Plasticwear. All rights reserved.</span><span>Prices shown are estimates in USD.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
