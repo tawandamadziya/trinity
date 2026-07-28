@@ -1,0 +1,11 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary browser rendering profiles
+.edge-*/
+.flyer-*/
+.sistaz-*/
+
+# Local server and editor files
+*.log
