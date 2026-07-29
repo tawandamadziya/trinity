@@ -1,6 +1,6 @@
-# Sistaz Plasticwear website
+# Sistaz Plasticware website
 
-Static company website and downloadable product flyer for Sistaz Plasticwear.
+Static company website and downloadable product flyer for Sistaz Plasticware.
 
 ## Structure
 
